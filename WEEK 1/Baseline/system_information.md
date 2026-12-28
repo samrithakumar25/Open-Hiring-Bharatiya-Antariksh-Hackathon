@@ -1,0 +1,11 @@
+C:\Users\keert>systeminfo
+
+Host Name: KEERTHI OS Name: Microsoft Windows 11 Home Single Language OS Version: 10.0.26300 N/A Build 26300 OS Manufacturer: Microsoft Corporation OS Configuration: Standalone Workstation OS Build Type: Multiprocessor Free Registered Owner: keerthiliya@outlook.com Registered Organization: N/A Product ID: 00356-24677-29858-AAOEM Original Install Date: 21-02-2025, 19:17:05 System Boot Time: 13-12-2026, 20:23:08 System Manufacturer: ASUSTeK COMPUTER INC. System Model: VivoBook_ASUSLaptop M1603QA_M1603QA System Type: x64-based PC Processor(s): 1 Processor(s) Installed. [01]: AMD64 Family 25 Model 80 Stepping 0 AuthenticAMD ~1908 Mhz BIOS Version: American Megatrends International, LLC. M1603QA.306, 21-11-2022 Windows Directory: C:\WINDOWS System Directory: C:\WINDOWS\system32 Boot Device: \Device\HarddiskVolume1 System Locale: en-us;English (United States) Input Locale: 00004009 Time Zone: (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi Total Physical Memory: 7,584 MB Available Physical Memory: 1,027 MB Virtual Memory: Max Size: 20,384 MB Virtual Memory: Available: 2,929 MB Virtual Memory: In Use: 17,455 MB Page File Location(s): C:\pagefile.sys Domain: WORKGROUP Logon Server: \KEERTHI Hotfix(s): 5 Hotfix(s) Installed. [01]: KB5137299 [02]: KB5054156 [03]: KB5121794 [04]: KB5143899 [05]: KB5135565 Network Card(s): 2 NIC(s) Installed. [01]: MediaTek Wi-Fi 6 MT7921 Wireless LAN Card Connection Name: Wi-Fi DHCP Enabled: Yes DHCP Server: 10.10.104.1 IP address(es) [01]: 10.10.105.78 [02]: fe80::32e9:cfe1:5106:ccda [02]: TAP-Windows Adapter V9 Connection Name: McAfee VPN Status: Media disconnected Virtualization-based security: Status: Running Required Security Properties: Base Virtualization Support Available Security Properties: Base Virtualization Support Secure Boot DMA Protection UEFI Code Readonly Mode Based Execution Control Services Configured: Hypervisor enforced Code Integrity Services Running: Hypervisor enforced Code Integrity App Control for Business policy: Enforced App Control for Business user mode policy: Off Security Features Enabled: Hyper-V Requirements: A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+C:\Users\keert>hostname keerthi
+
+C:\Users\keert>whoami keerthi\keert
+
+C:\Users\keert>ver
+
+Microsoft Windows [Version 10.0.26300.10253]
